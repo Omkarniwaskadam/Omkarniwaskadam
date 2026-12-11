@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Lifegaurd AI<br>👯 I’m looking for a internship in AI<br>🤝 I’m looking for help with backend <br>🌱 I’m currently learning to develop AI models<br>
+🔭 I’m currently improving my programming skills<br>👯 I’m looking for a internship in AI<br>🌱 I’m currently learning to develop AI models<br>
 
 
 ## 🌐 Socials:
